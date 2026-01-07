@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>module3</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <script type="module">
+        import snames,stuInfo from "./module3.js";
+        let sname = snames[0];
+        let branch = stuInfo.branch;
+        document.getElementById("demo").innerHTML=`student is ${sname} and branch is ${branch}`;
+    </script>
+</body>
+</html>

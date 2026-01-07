@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp</title>
+</head>
+<body>
+    <h2 id="header" style="color: red;text-align: center;">Please signup here!!!</h2>
+
+    <div id="formContainer" style="width:60%; margin:auto; background-color:white;  border-radius:10px;">
+        <form onsubmit="return validate()" action="success.html" method="post"enctype="multipart/form-data">
+            <table border="1" cellpadding="7"  >
+                <tr>
+                    <td ><label for="username">Enter UserName:</label></td>
+                    <td><input type="text" id="username" name="username"/></td>
+                </tr>
+                <tr>
+                    <td ><label for="password">Enter Password:</label></td>
+                    <td><input type="password" id="password" name="password"/></td>
+                </tr>
+                <tr>
+                    <td><label for="confpassword">Confirm Password:</label></td>
+                    <td><input type="password" id="confpass" name="confpassword"/></td>
+                </tr>
+                <tr>
+                    <td>Select Gender:</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="Male">
+                        <label for="male">Male</label>
+                        <input type="radio" id="female" name="gender" value="Female">
+                        <label for="female">Female</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="dob">Enter DOB:</label></td>
+                    <td><input type="date" id="dob" name="dob"></td>
+                </tr>
+                <tr>
+                    <td><label for="mobile">Enter MobileNumber:</label></td>
+                    <td><input type="tel" id="mobno" name="mobile"/></td>
+                </tr>
+                <tr>
+                    <td><label for="email">Enter Email:</label></td>
+                    <td><input type="email" id="email" name="email"/></td>
+                </tr>
+                <tr>
+                    <td><label for="address">Enter Address:</label></td>
+                    <td><textarea id="address" name="address"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="qualification">Select Qualification:</label></td>
+                    <td>
+                        <select id="qualification" name="qualification">
+                            <option value="">Select</option>
+                            <option value="10">10th</option>
+                            <option value="12">12th</option>
+                            <option value="diploma">Diploma</option>
+                            <option value="btech">B.Tech</option>
+                            <option value="mtech">M.Tech</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="skills">Choose your Skills:</label></td>
+                    <td>
+                        <select id="skills" name="skills" multiple size="4">
+                            <option value="java">Java</option>
+                            <option value="html">HTML5</option>
+                            <option value="css">CSS3</option>
+                            <option value="js">JavaScript</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Prefered Shift:</td>
+                    <td>
+                        <input type="checkbox" id="day" name="shift" value="day">
+                        <label for="day">DayShift</label>
+                        <input type="checkbox" id="night" name="shift" value="night">
+                        <label for="night">NightShift</label>
+                        <input type="checkbox" id="both" name="shift" value="both">
+                        <label for="both">Both</label>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="resume">Upload your resume:</label></td>
+                    <td><input type="file" id="resume" name="resume"></td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align:center;">
+                        <input type="submit" value="Register"/>
+                        <input type="reset" value="Reset"/>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+
+    <script src="signupValidate.js"></script>
+</body>
+</html>
